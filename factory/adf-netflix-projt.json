@@ -1,0 +1,15 @@
+{
+	"name": "adf-netflix-projt",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7694d1c8-8a0f-4c1f-81ae-554f45e78759",
+		"tenantId": "d0061c7c-7c1d-4875-94ca-9959bc836c5b"
+	}
+}
